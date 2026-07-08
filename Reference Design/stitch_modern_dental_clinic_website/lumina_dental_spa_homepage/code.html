@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Lumina Dental Spa | Excellence in Modern Dentistry</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Playfair+Display:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-surface-variant": "#41474e",
+                    "primary-fixed-dim": "#9bccf6",
+                    "on-error-container": "#93000a",
+                    "on-primary-fixed": "#001e30",
+                    "inverse-surface": "#2e3132",
+                    "on-primary-container": "#94c5ee",
+                    "on-primary": "#ffffff",
+                    "background": "#f8f9fa",
+                    "secondary": "#526069",
+                    "on-secondary": "#ffffff",
+                    "error": "#ba1a1a",
+                    "surface-container-high": "#e7e8e9",
+                    "on-secondary-fixed": "#0f1d25",
+                    "primary": "#003b5a",
+                    "inverse-primary": "#9bccf6",
+                    "on-error": "#ffffff",
+                    "secondary-fixed-dim": "#bac9d3",
+                    "tertiary-fixed-dim": "#44dfab",
+                    "surface-container": "#edeeef",
+                    "on-secondary-container": "#56656e",
+                    "surface-container-lowest": "#ffffff",
+                    "on-tertiary-fixed-variant": "#00513a",
+                    "on-background": "#191c1d",
+                    "surface": "#f8f9fa",
+                    "on-tertiary-container": "#39d7a4",
+                    "primary-fixed": "#cbe6ff",
+                    "surface-bright": "#f8f9fa",
+                    "primary-container": "#1a5276",
+                    "secondary-fixed": "#d6e5ef",
+                    "surface-dim": "#d9dadb",
+                    "on-primary-fixed-variant": "#0e4b6e",
+                    "on-tertiary": "#ffffff",
+                    "on-secondary-fixed-variant": "#3b4951",
+                    "inverse-on-surface": "#f0f1f2",
+                    "on-surface": "#191c1d",
+                    "surface-container-low": "#f3f4f5",
+                    "on-tertiary-fixed": "#002116",
+                    "surface-variant": "#e1e3e4",
+                    "outline-variant": "#c1c7cf",
+                    "surface-container-highest": "#e1e3e4",
+                    "outline": "#72787f",
+                    "tertiary-container": "#005940",
+                    "secondary-container": "#d3e2ed",
+                    "surface-tint": "#2f6388",
+                    "tertiary": "#003f2d",
+                    "tertiary-fixed": "#67fcc6",
+                    "error-container": "#ffdad6"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "base": "8px",
+                    "xl": "80px",
+                    "sm": "12px",
+                    "container-max": "1200px",
+                    "md": "24px",
+                    "gutter": "24px",
+                    "xs": "4px",
+                    "lg": "48px"
+            },
+            "fontFamily": {
+                    "headline-sm": ["Playfair Display"],
+                    "display-lg": ["Playfair Display"],
+                    "body-sm": ["Inter"],
+                    "headline-md": ["Playfair Display"],
+                    "body-lg": ["Inter"],
+                    "body-md": ["Inter"],
+                    "display-lg-mobile": ["Playfair Display"],
+                    "button": ["Inter"],
+                    "label-md": ["Inter"]
+            },
+            "fontSize": {
+                    "headline-sm": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                    "display-lg": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                    "body-sm": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                    "headline-md": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+                    "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                    "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                    "display-lg-mobile": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+                    "button": ["16px", { "lineHeight": "20px", "fontWeight": "500" }],
+                    "label-md": ["14px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600" }]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            vertical-align: middle;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+        .hero-gradient {
+            background: linear-gradient(to right, rgba(255,255,255,0.9) 30%, rgba(255,255,255,0) 100%);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-surface/90 backdrop-blur-md shadow-sm border-b border-outline-variant/30">
+<div class="max-w-container-max mx-auto px-gutter py-4 flex justify-between items-center">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="medical_services">medical_services</span>
+<span class="font-headline-sm text-headline-sm font-semibold text-primary">Lumina Dental Spa</span>
+</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-primary font-semibold border-b-2 border-primary pb-1 font-body-md" href="#">Home</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md" href="#">About Us</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md" href="#">Services</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md" href="#">Contact</a>
+</div>
+<div class="flex items-center gap-4">
+<div class="hidden lg:flex items-center gap-2 text-primary">
+<span class="material-symbols-outlined" data-icon="call">call</span>
+<span class="font-label-md">(555) 123-4567</span>
+</div>
+<button class="bg-primary-container text-on-primary-container px-6 py-2 rounded-full font-button text-button hover:opacity-90 transition-all active:scale-95">
+                    Book Now
+                </button>
+</div>
+</div>
+</nav>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative h-[870px] min-h-[600px] flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover" data-alt="A professional and warm high-key portrait of a smiling female dentist and a happy patient in a bright, modern dental office with soft teal accents. The lighting is ethereal and clean, reflecting a high-end spa aesthetic. The background features state-of-the-art dental equipment subtly blurred, focusing on the genuine human connection and bright white smiles." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDA5fuByBKb-Tw0ZyrTKF9cUa_-5apopqxiFMmz1cqlmexRjz1P-WlRuJPf3j0uMUkuUZmTHSHoO5hCu4wYQJXpNrbDq_B76vsELiuALG5O0Tc76KyrldjJgdIcKsPsZTSsCziHrp8tKoW76RTLcEryI97dmZnlJNdEKG9t9OHDHIQcq8EcxVP13gSepDHuwkcp3JAXD9KVIExZHlTm86YmQ1PM-u5lbh7KObR5yb-cQ4Y-naBgIwMdnw"/>
+<div class="absolute inset-0 hero-gradient"></div>
+</div>
+<div class="relative z-10 max-w-container-max mx-auto px-gutter w-full">
+<div class="max-w-2xl">
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg text-primary mb-6">
+                        Your Trusted Dental Partner for a Healthy &amp; Beautiful Smile
+                    </h1>
+<p class="font-body-lg text-body-lg text-secondary mb-10 max-w-lg">
+                        Experience boutique dentistry where clinical excellence meets serene comfort. We transform your visit into a rejuvenating spa-like experience.
+                    </p>
+<div class="flex flex-col sm:flex-row gap-4">
+<button class="bg-on-tertiary-container text-tertiary-fixed px-8 py-4 rounded-lg font-button text-button shadow-lg hover:brightness-110 transition-all">
+                            Book an Appointment
+                        </button>
+<button class="border-2 border-primary text-primary px-8 py-4 rounded-lg font-button text-button hover:bg-primary hover:text-white transition-all">
+                            Explore Services
+                        </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Why Choose Us -->
+<section class="py-xl bg-surface">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="text-center mb-lg">
+<h2 class="font-headline-md text-headline-md text-primary mb-4">Why Choose Us</h2>
+<p class="text-on-surface-variant max-w-2xl mx-auto">We redefine dentistry by focusing on your total well-being, utilizing advanced technology in a calming environment.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-md">
+<div class="p-8 rounded-xl bg-surface-container-low border border-outline-variant/30 text-center hover:shadow-md transition-shadow">
+<div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-6">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="verified">verified</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-3">Experience</h3>
+<p class="text-body-sm text-on-surface-variant">Over 20 years of clinical excellence and specialized training in aesthetic dentistry.</p>
+</div>
+<div class="p-8 rounded-xl bg-surface-container-low border border-outline-variant/30 text-center hover:shadow-md transition-shadow">
+<div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-6">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="precision_manufacturing">precision_manufacturing</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-3">Technology</h3>
+<p class="text-body-sm text-on-surface-variant">State-of-the-art 3D imaging and laser dentistry for precise, effective results.</p>
+</div>
+<div class="p-8 rounded-xl bg-surface-container-low border border-outline-variant/30 text-center hover:shadow-md transition-shadow">
+<div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-6">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="sentiment_very_satisfied">sentiment_very_satisfied</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-3">Pain-Free</h3>
+<p class="text-body-sm text-on-surface-variant">Advanced sedation options and gentle techniques to ensure your absolute comfort.</p>
+</div>
+<div class="p-8 rounded-xl bg-surface-container-low border border-outline-variant/30 text-center hover:shadow-md transition-shadow">
+<div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-6">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="group">group</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-3">Happy Patients</h3>
+<p class="text-body-sm text-on-surface-variant">Join thousands of patients who have rediscovered their confidence through our care.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Services Preview -->
+<section class="py-xl bg-surface-container-lowest">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="flex flex-col md:flex-row justify-between items-end mb-lg gap-4">
+<div>
+<h2 class="font-headline-md text-headline-md text-primary mb-2">Our Signature Services</h2>
+<p class="text-on-surface-variant">Comprehensive care tailored to your unique smile journey.</p>
+</div>
+<a class="text-primary font-semibold flex items-center gap-1 hover:underline" href="#">
+                        View All Services <span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-md">
+<!-- Service 1 -->
+<div class="group relative overflow-hidden rounded-xl border border-outline-variant/50 hover:border-primary/50 transition-all">
+<div class="aspect-video relative overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Close up of a perfect, white smile being analyzed by a professional dentist. The lighting is soft and clinical yet warm, with a shallow depth of field. High-end spa atmosphere with teal and white color palette." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDin1ZeQB1Gy_nQrqjX_yLxKMYXvE4K7JXf-ydLWlPXEKTn8WDhsa_Gyl6hOONJmpnlUfhiNXYrwm_y8DCN0TqZh-bjf7mPs68vSx-3tXOeCe1g_ucEutV8lbkujvksmuIBB7Ub4JIJ8jzoafYNg_OecvaQ9aSi_yuG0F61oEwFYvIO3XU-OSB5VWQ09LRNhVzarUuIur3fT8g-Wr4xe5z7uN-iV1-s_PpcqY5fzC1pgbQsHvQwHHRS7w"/>
+</div>
+<div class="p-6 bg-white">
+<div class="flex items-center gap-3 mb-3">
+<span class="material-symbols-outlined text-primary" data-icon="auto_fix_high">auto_fix_high</span>
+<h3 class="font-headline-sm text-headline-sm text-primary">Cosmetic Dentistry</h3>
+</div>
+<p class="text-body-sm text-on-surface-variant mb-4">Veneers, whitening, and full smile makeovers to enhance your natural beauty.</p>
+</div>
+</div>
+<!-- Service 2 -->
+<div class="group relative overflow-hidden rounded-xl border border-outline-variant/50 hover:border-primary/50 transition-all">
+<div class="aspect-video relative overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Modern dental implant technology shown as a 3D model in a clean, high-tech dental laboratory environment. Soft teal lighting and pristine white surfaces evoke a professional and safe medical setting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAzckPaYjE32Qrq2Kqo6Xl4J-pCWj5opUHxQCo-sJ-3wkYVAgdwgNzzrzursIA4_cOPShAzI5Q1AQMXL_QIGpEYFNHsr9dQ0p9EtX-doKmm-zZJfALQ8XiJmHHoTTL52-rvRUn7UExVYhHSA-33vycgcZz_KiGdzRlXbCCGXOTwHdtnOcdseE7tdBnkfC5wJOnbW6OrDxNmIh1pmJZ_QmKnvU9rS8l-82KqL1AbhQoTdK1ComGNpFtQ6w"/>
+</div>
+<div class="p-6 bg-white">
+<div class="flex items-center gap-3 mb-3">
+<span class="material-symbols-outlined text-primary" data-icon="dentistry">dentistry</span>
+<h3 class="font-headline-sm text-headline-sm text-primary">Dental Implants</h3>
+</div>
+<p class="text-body-sm text-on-surface-variant mb-4">Permanent, natural-looking solutions for missing teeth using titanium technology.</p>
+</div>
+</div>
+<!-- Service 3 -->
+<div class="group relative overflow-hidden rounded-xl border border-outline-variant/50 hover:border-primary/50 transition-all">
+<div class="aspect-video relative overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A pair of clear orthodontic aligners sitting on a clean white surface with a soft teal blue background. The lighting is crisp and minimalistic, highlighting the transparency and quality of the product." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCwdcG0C2tqtsg7G4XRSvDyOG3dcBuTXgIXsPPQkLr02eFIj_iql2NVDytviAhysBavgMCC4lglP1ibfKxcTFs3qA0dM-Q67j_FwzG-lE8dD7DCvH3Ceu3NqcPrVZbV21gEyb1wGihwCMW180dcp3wPdFkngjt2vYjkScpg9YQ2adneriZ8AqAbGK8FWxIq989Bax9FmUFQfXa1D5qF2Fh00fibPGZ8dyPfcum3MI7sGreoAtw4OUaNGA"/>
+</div>
+<div class="p-6 bg-white">
+<div class="flex items-center gap-3 mb-3">
+<span class="material-symbols-outlined text-primary" data-icon="align_items_stretch">align_items_stretch</span>
+<h3 class="font-headline-sm text-headline-sm text-primary">Orthodontics</h3>
+</div>
+<p class="text-body-sm text-on-surface-variant mb-4">Invisalign and traditional braces to align your smile with comfort and precision.</p>
+</div>
+</div>
+<!-- Service 4 -->
+<div class="group relative overflow-hidden rounded-xl border border-outline-variant/50 hover:border-primary/50 transition-all">
+<div class="aspect-video relative overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A macro shot of a dental hygiene tool and a model of teeth, emphasizing preventive care. Clean, bright, airy spa-like environment with soft natural light and professional dental equipment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCaoixipWQRKKg41xWbuHaeqm2YHrD86a9tkCRTAlEDx5IUgo7o5fhsGaEIwpRiJpAD3RE5E14OkvFYIxjACqzbreabZr2Nki-ygX_hqzBG-qHPGLMqKERBP2tk8W3x7u4DzqxT6mhm3IjJiydK7SEMCtDRr6HrhZ9b1o57WkQSjw-mO02leR0OMzAjAgy7zFgJYr-8rj63kkB56ko2J6nL7n2H3hW6vDcHKEMRyx5BSfx-nmL39lyXqg"/>
+</div>
+<div class="p-6 bg-white">
+<div class="flex items-center gap-3 mb-3">
+<span class="material-symbols-outlined text-primary" data-icon="health_and_safety">health_and_safety</span>
+<h3 class="font-headline-sm text-headline-sm text-primary">Preventive Care</h3>
+</div>
+<p class="text-body-sm text-on-surface-variant mb-4">Routine cleanings and comprehensive exams to maintain lifelong oral health.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonials -->
+<section class="py-xl bg-surface-container-high relative overflow-hidden">
+<div class="max-w-container-max mx-auto px-gutter relative z-10">
+<div class="text-center mb-lg">
+<h2 class="font-headline-md text-headline-md text-primary mb-2">Patient Stories</h2>
+<p class="text-on-surface-variant">Real experiences from our dental spa family.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-md">
+<!-- Testimonial 1 -->
+<div class="glass-card p-8 rounded-2xl flex flex-col justify-between">
+<div>
+<div class="flex text-[#FFD700] mb-4">
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-on-surface italic mb-6">"The most relaxing dental visit I've ever had. It truly feels like a spa, and the staff is incredibly professional. My smile has never looked better!"</p>
+</div>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full overflow-hidden bg-surface-dim">
+<img class="w-full h-full object-cover" data-alt="A close-up portrait of a middle-aged woman with a radiant, natural smile. Soft studio lighting, minimalist light-mode aesthetic, corporate modern style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDhVeIwSKL3YZ9YKxCOvV0Bp70P4zBLhk4xOaQCWpf-WRl6efvN0FGBeK-B-3YOw9x_fXv7tzR4a6WQWUuNYEJvMSPWV0GI4eqOnJVVS071dwcUeKOpW0g0uLdMVHUnPeenIKqDEEcgRNN_Dz_A-E6fJRiqLK3pAkpdlrJ-rb4y4aKa6S2chge3ApszIVygsAqHwE3-YxEXvqQwF_WlcmudX7h1LSp0Fe_RYTA0VAM0OQyuV_yXmR2zoQ"/>
+</div>
+<div>
+<h4 class="font-label-md text-primary">Sarah Jenkins</h4>
+<p class="text-[12px] text-on-surface-variant">Patient for 3 years</p>
+</div>
+</div>
+</div>
+<!-- Testimonial 2 -->
+<div class="glass-card p-8 rounded-2xl flex flex-col justify-between">
+<div>
+<div class="flex text-[#FFD700] mb-4">
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-on-surface italic mb-6">"I was always anxious about dental work until I found Lumina. Their pain-free approach and calming environment completely changed my perspective."</p>
+</div>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full overflow-hidden bg-surface-dim">
+<img class="w-full h-full object-cover" data-alt="A portrait of a confident man in his 30s with a bright smile. Clean, professional lighting in a modern interior setting. The aesthetic is bright and clean." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCydSY_tQdwt9IRijSquEMa1h_Kx6j17irucl5u-GEeiG7FbATGY8B6P8ILlfuigqd18F30wUZT84HpMqf6PvsmmbkhcGOkJIU2SqiDUfMG_ATmoC7MHpPopdebzuFZFzo6amDJ91ejeyFrJFUDEWL3A1WrsOesIb-WbxjFjT8iBPNeGZcriQXZB62GWBywhaa-Cgm0dTL3G97Q83_G3vBL2L3FPaKDG8A-wgrMACVjg07VjbQpR15-ew"/>
+</div>
+<div>
+<h4 class="font-label-md text-primary">David Chen</h4>
+<p class="text-[12px] text-on-surface-variant">Invisalign Patient</p>
+</div>
+</div>
+</div>
+<!-- Testimonial 3 -->
+<div class="glass-card p-8 rounded-2xl flex flex-col justify-between">
+<div>
+<div class="flex text-[#FFD700] mb-4">
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-on-surface italic mb-6">"Excellence in every detail. From the reception to the procedure, everything is top-notch. Highly recommend for anyone looking for premium care."</p>
+</div>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full overflow-hidden bg-surface-dim">
+<img class="w-full h-full object-cover" data-alt="A portrait of an elderly gentleman with a warm, kind smile. Soft, professional lighting, high-key background, airy and high-end aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB5rLvDVs3MW_RSeorXYrXU-molos5FPPejpRVNTTw2sxFolGa7ki1Cg5yOk1vBkGBikIU2KZd93OCxtnPMSzryJZya_gCBehjgEmteYtBGHQJROAJW-ot_fH5JLhH80Ap5MOB7chQmw1JxHEPnKeeGXZWPHH2q2fjbdAjtMXnilLO6pohtww5HTOaeJuB33GWQ0nhROa7OkCpVknjbSv0Q8lxEw-Ukpr-roDjFsBxpMsv-5hY9mjEebw"/>
+</div>
+<div>
+<h4 class="font-label-md text-primary">Michael Roberts</h4>
+<p class="text-[12px] text-on-surface-variant">Patient for 5 years</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Final CTA -->
+<section class="py-xl bg-primary text-white text-center">
+<div class="max-w-container-max mx-auto px-gutter">
+<h2 class="font-headline-md text-headline-md mb-6">Ready for Your New Smile?</h2>
+<p class="font-body-lg mb-10 max-w-xl mx-auto opacity-90">Schedule your consultation today and take the first step towards a healthier, brighter smile in our luxury spa environment.</p>
+<div class="flex justify-center gap-6">
+<button class="bg-tertiary-fixed text-on-tertiary-fixed px-10 py-4 rounded-full font-button text-button hover:shadow-xl hover:scale-105 transition-all">
+                        Schedule Consultation
+                    </button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-highest mt-lg w-full">
+<div class="max-w-container-max mx-auto px-gutter py-lg flex flex-col md:flex-row justify-between gap-md">
+<div class="flex flex-col gap-4 max-w-sm">
+<span class="font-headline-sm text-headline-sm font-bold text-primary">Lumina Dental Spa</span>
+<p class="text-body-sm text-on-surface-variant">Redefining modern dentistry with a focus on patient comfort and clinical excellence. Your journey to a better smile starts here.</p>
+<div class="flex gap-4 mt-2">
+<span class="material-symbols-outlined text-primary cursor-pointer hover:opacity-70" data-icon="facebook">face_nod</span>
+<span class="material-symbols-outlined text-primary cursor-pointer hover:opacity-70" data-icon="instagram">infrared</span>
+<span class="material-symbols-outlined text-primary cursor-pointer hover:opacity-70" data-icon="linkedin">dine_in</span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-x-12 gap-y-4">
+<div class="flex flex-col gap-2">
+<h5 class="font-label-md text-primary mb-2">Links</h5>
+<a class="text-on-surface-variant hover:text-primary transition-colors text-body-sm" href="#">Privacy Policy</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors text-body-sm" href="#">Terms of Service</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors text-body-sm" href="#">Patient Portal</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors text-body-sm" href="#">Careers</a>
+</div>
+<div class="flex flex-col gap-2">
+<h5 class="font-label-md text-primary mb-2">Location</h5>
+<p class="text-on-surface-variant text-body-sm">123 Wellness Way,<br/>Suite 400<br/>Modern City, MC 54321</p>
+</div>
+</div>
+</div>
+<div class="border-t border-outline-variant/30 max-w-container-max mx-auto px-gutter py-6 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-label-md text-on-surface-variant">© 2024 Lumina Dental Spa. Excellence in Modern Dentistry.</p>
+<div class="flex gap-6">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="payments">payments</span>
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="health_and_safety">health_and_safety</span>
+</div>
+</div>
+</footer>
+<script>
+        // Simple scroll interaction for header
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 20) {
+                nav.classList.add('shadow-md');
+                nav.classList.remove('shadow-sm');
+            } else {
+                nav.classList.add('shadow-sm');
+                nav.classList.remove('shadow-md');
+            }
+        });
+    </script>
+</body></html>

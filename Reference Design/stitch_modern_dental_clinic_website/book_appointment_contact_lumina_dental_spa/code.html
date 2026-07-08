@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Book Appointment | Lumina Dental Spa</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Playfair+Display:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-surface-variant": "#41474e",
+                      "primary-fixed-dim": "#9bccf6",
+                      "on-error-container": "#93000a",
+                      "on-primary-fixed": "#001e30",
+                      "inverse-surface": "#2e3132",
+                      "on-primary-container": "#94c5ee",
+                      "on-primary": "#ffffff",
+                      "background": "#f8f9fa",
+                      "secondary": "#526069",
+                      "on-secondary": "#ffffff",
+                      "error": "#ba1a1a",
+                      "surface-container-high": "#e7e8e9",
+                      "on-secondary-fixed": "#0f1d25",
+                      "primary": "#003b5a",
+                      "inverse-primary": "#9bccf6",
+                      "on-error": "#ffffff",
+                      "secondary-fixed-dim": "#bac9d3",
+                      "tertiary-fixed-dim": "#44dfab",
+                      "surface-container": "#edeeef",
+                      "on-secondary-container": "#56656e",
+                      "surface-container-lowest": "#ffffff",
+                      "on-tertiary-fixed-variant": "#00513a",
+                      "on-background": "#191c1d",
+                      "surface": "#f8f9fa",
+                      "on-tertiary-container": "#39d7a4",
+                      "primary-fixed": "#cbe6ff",
+                      "surface-bright": "#f8f9fa",
+                      "primary-container": "#1a5276",
+                      "secondary-fixed": "#d6e5ef",
+                      "surface-dim": "#d9dadb",
+                      "on-primary-fixed-variant": "#0e4b6e",
+                      "on-tertiary": "#ffffff",
+                      "on-secondary-fixed-variant": "#3b4951",
+                      "inverse-on-surface": "#f0f1f2",
+                      "on-surface": "#191c1d",
+                      "surface-container-low": "#f3f4f5",
+                      "on-tertiary-fixed": "#002116",
+                      "surface-variant": "#e1e3e4",
+                      "outline-variant": "#c1c7cf",
+                      "surface-container-highest": "#e1e3e4",
+                      "outline": "#72787f",
+                      "tertiary-container": "#005940",
+                      "secondary-container": "#d3e2ed",
+                      "surface-tint": "#2f6388",
+                      "tertiary": "#003f2d",
+                      "tertiary-fixed": "#67fcc6",
+                      "error-container": "#ffdad6"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "base": "8px",
+                      "xl": "80px",
+                      "sm": "12px",
+                      "container-max": "1200px",
+                      "md": "24px",
+                      "gutter": "24px",
+                      "xs": "4px",
+                      "lg": "48px"
+              },
+              "fontFamily": {
+                      "headline-sm": ["Playfair Display"],
+                      "display-lg": ["Playfair Display"],
+                      "body-sm": ["Inter"],
+                      "headline-md": ["Playfair Display"],
+                      "body-lg": ["Inter"],
+                      "body-md": ["Inter"],
+                      "display-lg-mobile": ["Playfair Display"],
+                      "button": ["Inter"],
+                      "label-md": ["Inter"]
+              },
+              "fontSize": {
+                      "headline-sm": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                      "display-lg": ["56px", {"lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                      "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                      "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                      "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "display-lg-mobile": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                      "button": ["16px", {"lineHeight": "20px", "fontWeight": "500"}],
+                      "label-md": ["14px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .spa-shadow {
+            box-shadow: 0 20px 40px -5px rgba(26, 82, 118, 0.06);
+        }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+        .faq-accordion[open] .faq-icon {
+            transform: rotate(180deg);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md selection:bg-primary-container selection:text-white">
+<!-- Top Navigation Shell -->
+<header class="fixed top-0 w-full z-50 bg-surface/90 backdrop-blur-md border-b border-outline-variant/30 shadow-sm">
+<nav class="flex justify-between items-center max-w-container-max mx-auto px-gutter py-4">
+<div class="font-headline-sm text-headline-sm font-semibold text-primary">Lumina Dental Spa</div>
+<div class="hidden md:flex items-center gap-lg">
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md" href="#">Home</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md" href="#">About Us</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md" href="#">Services</a>
+<a class="text-primary font-semibold border-b-2 border-primary pb-1 font-body-md" href="#">Contact</a>
+<button class="bg-primary-container text-on-primary-container px-6 py-2 rounded-lg font-button hover:opacity-90 transition-opacity active:scale-95 duration-150 ease-in-out">
+                    Book Now
+                </button>
+</div>
+<!-- Mobile Menu Toggle (Simplified) -->
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</nav>
+</header>
+<main class="pt-32">
+<!-- Hero Section -->
+<section class="max-w-container-max mx-auto px-gutter mb-xl">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-lg items-center">
+<div class="space-y-md">
+<span class="font-label-md text-label-md text-tertiary-container uppercase tracking-widest bg-tertiary-fixed/20 px-3 py-1 rounded-full">Your Journey Starts Here</span>
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg text-primary leading-tight">
+                        Experience Dentistry <br/> redefined as <span class="italic text-secondary">Wellness.</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl">
+                        Schedule your visit at our boutique spa-inspired clinic. We combine clinical excellence with a calming atmosphere to ensure your comfort at every step.
+                    </p>
+</div>
+<div class="relative h-[400px] rounded-xl overflow-hidden spa-shadow">
+<div class="absolute inset-0 bg-cover bg-center" data-alt="A serene, high-end boutique dental spa interior. The space features minimalist white furniture, soft warm lighting, and lush indoor greenery. Large windows let in natural light, casting soft shadows across a light gray marble floor, creating a calming, clinical yet welcoming medical atmosphere." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB64IApPSIdctAWp_nnNK8zFXs6rwz3rlA1nE7e60MsOKB-w5RY3dxHNypgcSKuC67UojFSO-alvfER5ykSLfgfRfhPslmBfgNj2zTplK-u5ylAgExuwkITmWJAYZnCDkJfvkVqXxqSDWnuPz5OpFj2RQ5KIT1lrLRIIE6FoSWASvHcdhx7gsV3CTIHs8qKo8Buz0SMK9lDY8J8NqIOoHH-SPxn1sZ6tfdTsnXHsCnejmqNCTMmnnlvBA')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/20 to-transparent"></div>
+</div>
+</div>
+</section>
+<!-- Main Content: Form & Info Bento -->
+<section class="max-w-container-max mx-auto px-gutter mb-xl">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter">
+<!-- Appointment Form Card -->
+<div class="lg:col-span-7 bg-surface-container-lowest rounded-xl p-lg spa-shadow border border-outline-variant/30">
+<h2 class="font-headline-md text-headline-md text-primary mb-md">Request an Appointment</h2>
+<form class="grid grid-cols-1 md:grid-cols-2 gap-md" onsubmit="event.preventDefault()">
+<div class="space-y-xs">
+<label class="font-label-md text-body-sm text-on-surface-variant">Full Name</label>
+<input class="w-full bg-surface-container-low border-b-2 border-transparent focus:border-primary focus:ring-0 transition-all px-4 py-3 rounded-t-lg font-body-md" placeholder="Jane Doe" type="text"/>
+</div>
+<div class="space-y-xs">
+<label class="font-label-md text-body-sm text-on-surface-variant">Email Address</label>
+<input class="w-full bg-surface-container-low border-b-2 border-transparent focus:border-primary focus:ring-0 transition-all px-4 py-3 rounded-t-lg font-body-md" placeholder="jane@example.com" type="email"/>
+</div>
+<div class="space-y-xs">
+<label class="font-label-md text-body-sm text-on-surface-variant">Phone Number</label>
+<input class="w-full bg-surface-container-low border-b-2 border-transparent focus:border-primary focus:ring-0 transition-all px-4 py-3 rounded-t-lg font-body-md" placeholder="+1 (555) 000-0000" type="tel"/>
+</div>
+<div class="space-y-xs">
+<label class="font-label-md text-body-sm text-on-surface-variant">Preferred Date</label>
+<input class="w-full bg-surface-container-low border-b-2 border-transparent focus:border-primary focus:ring-0 transition-all px-4 py-3 rounded-t-lg font-body-md" type="date"/>
+</div>
+<div class="md:col-span-2 space-y-xs">
+<label class="font-label-md text-body-sm text-on-surface-variant">Your Message (Optional)</label>
+<textarea class="w-full bg-surface-container-low border-b-2 border-transparent focus:border-primary focus:ring-0 transition-all px-4 py-3 rounded-t-lg font-body-md resize-none" placeholder="How can we help you today?" rows="4"></textarea>
+</div>
+<div class="md:col-span-2 pt-4">
+<button class="w-full md:w-auto bg-primary-container text-on-primary-container px-12 py-4 rounded-lg font-button text-lg hover:opacity-90 transition-all active:scale-95 flex items-center justify-center gap-sm">
+<span>Request a Callback</span>
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</form>
+</div>
+<!-- Info Column -->
+<div class="lg:col-span-5 flex flex-col gap-gutter">
+<!-- Contact Info Card -->
+<div class="bg-surface-container rounded-xl p-gutter space-y-lg border border-outline-variant/30">
+<div class="flex items-start gap-md">
+<div class="bg-primary/10 p-3 rounded-lg text-primary">
+<span class="material-symbols-outlined">location_on</span>
+</div>
+<div>
+<h4 class="font-label-md text-primary">Our Location</h4>
+<p class="font-body-md text-on-surface-variant">123 Serenity Lane, Wellness District<br/>Beverly Hills, CA 90210</p>
+</div>
+</div>
+<div class="flex items-start gap-md">
+<div class="bg-primary/10 p-3 rounded-lg text-primary">
+<span class="material-symbols-outlined">call</span>
+</div>
+<div>
+<h4 class="font-label-md text-primary">Phone &amp; Support</h4>
+<p class="font-body-md text-on-surface-variant">+1 (310) 555-7890<br/>concierge@luminaspa.com</p>
+</div>
+</div>
+<div class="flex items-start gap-md">
+<div class="bg-primary/10 p-3 rounded-lg text-primary">
+<span class="material-symbols-outlined">schedule</span>
+</div>
+<div>
+<h4 class="font-label-md text-primary">Working Hours</h4>
+<ul class="font-body-md text-on-surface-variant">
+<li class="flex justify-between gap-xl"><span>Mon - Fri:</span> <span class="font-semibold text-primary">8:00 AM - 6:00 PM</span></li>
+<li class="flex justify-between gap-xl"><span>Saturday:</span> <span class="font-semibold text-primary">9:00 AM - 2:00 PM</span></li>
+<li class="flex justify-between gap-xl"><span>Sunday:</span> <span class="font-semibold">Closed</span></li>
+</ul>
+</div>
+</div>
+</div>
+<!-- Map Card -->
+<div class="flex-grow rounded-xl overflow-hidden border border-outline-variant/30 min-h-[300px] relative spa-shadow">
+<div class="absolute inset-0 bg-surface-dim flex items-center justify-center" data-location="Beverly Hills" style="">
+<div class="text-center space-y-base">
+<span class="material-symbols-outlined text-primary text-4xl">map</span>
+<p class="font-body-sm text-on-surface-variant">Interactive Map Loading...</p>
+</div>
+</div>
+<!-- Simulated Map Texture Overlay -->
+<div class="absolute inset-0 pointer-events-none opacity-20 bg-[url('https://www.transparenttextures.com/patterns/pinstriped-suit.png')]"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- FAQ Section -->
+<section class="bg-surface-container-high py-xl">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="text-center mb-lg space-y-base">
+<h2 class="font-headline-md text-headline-md text-primary">Common Inquiries</h2>
+<p class="font-body-lg text-on-surface-variant max-w-2xl mx-auto">Answers to frequently asked questions about your journey with Lumina Dental Spa.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-md max-w-4xl mx-auto">
+<!-- FAQ Item 1 -->
+<details class="faq-accordion group bg-surface-container-lowest rounded-xl border border-outline-variant/30 overflow-hidden" open="">
+<summary class="flex justify-between items-center p-md cursor-pointer list-none">
+<span class="font-headline-sm text-lg text-primary">Do you accept insurance?</span>
+<span class="faq-icon material-symbols-outlined transition-transform duration-300">expand_more</span>
+</summary>
+<div class="px-md pb-md font-body-md text-on-surface-variant">
+                            Yes, we work with most major PPO insurance providers. Our concierge team will handle all billing inquiries and maximize your benefits for every treatment.
+                        </div>
+</details>
+<!-- FAQ Item 2 -->
+<details class="faq-accordion group bg-surface-container-lowest rounded-xl border border-outline-variant/30 overflow-hidden">
+<summary class="flex justify-between items-center p-md cursor-pointer list-none">
+<span class="font-headline-sm text-lg text-primary">What should I expect for my first visit?</span>
+<span class="faq-icon material-symbols-outlined transition-transform duration-300">expand_more</span>
+</summary>
+<div class="px-md pb-md font-body-md text-on-surface-variant">
+                            Your first visit includes a comprehensive digital wellness scan, oral health consultation, and a personalized treatment plan in our calming spa environment.
+                        </div>
+</details>
+<!-- FAQ Item 3 -->
+<details class="faq-accordion group bg-surface-container-lowest rounded-xl border border-outline-variant/30 overflow-hidden">
+<summary class="flex justify-between items-center p-md cursor-pointer list-none">
+<span class="font-headline-sm text-lg text-primary">Do you offer sedation dentistry?</span>
+<span class="faq-icon material-symbols-outlined transition-transform duration-300">expand_more</span>
+</summary>
+<div class="px-md pb-md font-body-md text-on-surface-variant">
+                            We offer several comfort options, including conscious sedation and aromatherapy, to ensure a completely anxiety-free experience for our nervous patients.
+                        </div>
+</details>
+<!-- FAQ Item 4 -->
+<details class="faq-accordion group bg-surface-container-lowest rounded-xl border border-outline-variant/30 overflow-hidden">
+<summary class="flex justify-between items-center p-md cursor-pointer list-none">
+<span class="font-headline-sm text-lg text-primary">Are emergency visits available?</span>
+<span class="faq-icon material-symbols-outlined transition-transform duration-300">expand_more</span>
+</summary>
+<div class="px-md pb-md font-body-md text-on-surface-variant">
+                            Yes, we reserve daily slots for urgent dental needs. Please call our office directly for immediate assistance during business hours.
+                        </div>
+</details>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer Shell -->
+<footer class="bg-surface-container-highest mt-xl">
+<div class="max-w-container-max mx-auto px-gutter py-lg flex flex-col md:flex-row justify-between gap-md border-t border-outline-variant/20">
+<div class="space-y-md">
+<div class="font-headline-sm text-headline-sm font-bold text-primary">Lumina Dental Spa</div>
+<p class="font-body-sm text-on-surface-variant max-w-sm">© 2024 Lumina Dental Spa. Excellence in Modern Dentistry. Your comfort is our clinical priority.</p>
+</div>
+<div class="flex flex-wrap gap-lg">
+<div class="flex flex-col gap-sm">
+<span class="font-label-md text-primary">Quick Links</span>
+<a class="font-body-sm text-on-surface-variant hover:text-primary transition-colors" href="#">Patient Portal</a>
+<a class="font-body-sm text-on-surface-variant hover:text-primary transition-colors" href="#">Careers</a>
+</div>
+<div class="flex flex-col gap-sm">
+<span class="font-label-md text-primary">Legal</span>
+<a class="font-body-sm text-on-surface-variant hover:text-primary transition-colors" href="#">Privacy Policy</a>
+<a class="font-body-sm text-on-surface-variant hover:text-primary transition-colors" href="#">Terms of Service</a>
+</div>
+</div>
+</div>
+</footer>
+<script>
+        // Simple micro-interaction for the form fields
+        document.querySelectorAll('input, textarea').forEach(el => {
+            el.addEventListener('focus', () => {
+                el.parentElement.querySelector('label')?.classList.add('text-primary');
+            });
+            el.addEventListener('blur', () => {
+                el.parentElement.querySelector('label')?.classList.remove('text-primary');
+            });
+        });
+
+        // Add smooth scrolling behavior for internal links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body></html>
