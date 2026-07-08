@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn about Lumina Dental Spa's mission to redefine modern dentistry through spa-inspired experiences, advanced technology, and patient-centered care.">
+    <meta name="keywords" content="about dentist, dental spa, dental team, dentist near me, cosmetic dentist, best dentist">
+    <meta name="author" content="Lumina Dental Spa">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="About Us | Lumina Dental Spa">
+    <meta property="og:description" content="Meet the expert team at Lumina Dental Spa. Discover our mission to redefine modern dentistry.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://luminadentalspa.com/about">
+    
+    <title>About Us | Lumina Dental Spa</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23003b5a'><path d='M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-1 16H6c-.55 0-1-.45-1-1V6c0-.55.45-1 1-1h12c.55 0 1 .45 1 1v12c0 .55-.45 1-1 1z'/><circle cx='12' cy='12' r='3'/></svg>">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Material Symbols -->
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary': '#003b5a',
+                        'secondary': '#526069',
+                        'tertiary': '#67fcc6',
+                        'surface': '#ffffff',
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="navbar-inner">
+            <a href="index.html" class="nav-logo">
+                <span class="material-symbols-outlined">medical_services</span>
+                <span>Lumina Dental Spa</span>
+            </a>
+            
+            <div class="nav-links">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link active">About Us</a>
+                <a href="services.html" class="nav-link">Services</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </div>
+            
+            <div class="nav-cta">
+                <a href="tel:+15551234567" class="nav-phone">
+                    <span class="material-symbols-outlined">call</span>
+                    (555) 123-4567
+                </a>
+                <a href="contact.html" class="btn btn-primary btn-rounded">Book Now</a>
+            </div>
+            
+            <button class="mobile-menu-btn" aria-label="Open menu">
+                <span class="material-symbols-outlined">menu</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu-overlay" class="mobile-menu-overlay"></div>
+    <div id="mobile-menu" class="mobile-menu">
+        <div class="mobile-menu-header">
+            <span class="font-display text-xl font-semibold text-primary">Menu</span>
+            <button id="mobile-menu-close" class="mobile-menu-close" aria-label="Close menu">
+                <span class="material-symbols-outlined">close</span>
+            </button>
+        </div>
+        <div class="mobile-nav-links">
+            <a href="index.html" class="mobile-nav-link">Home</a>
+            <a href="about.html" class="mobile-nav-link active">About Us</a>
+            <a href="services.html" class="mobile-nav-link">Services</a>
+            <a href="contact.html" class="mobile-nav-link">Contact</a>
+            <a href="tel:+15551234567" class="mobile-nav-link flex items-center gap-2">
+                <span class="material-symbols-outlined">call</span>
+                (555) 123-4567
+            </a>
+            <a href="contact.html" class="btn btn-primary btn-full mt-4">Book Appointment</a>
+        </div>
+    </div>
+
+    <main>
+        <!-- Page Hero -->
+        <section class="page-hero">
+            <div class="container page-hero-content">
+                <span class="page-hero-label reveal">Our Story</span>
+                <h1 class="page-hero-title reveal delay-100">
+                    Precision Care in a <span class="italic">State of Serenity.</span>
+                </h1>
+                <p class="page-hero-description reveal delay-200">
+                    Founded with the vision that dental care should be restorative for both the body and the mind.
+                </p>
+            </div>
+        </section>
+
+        <!-- Our Story -->
+        <section class="section bg-white">
+            <div class="container">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                    <div class="reveal">
+                        <p class="text-lg text-on-surface-variant leading-relaxed mb-6">
+                            Founded with the vision that dental care should be restorative for both the body and the mind, Lumina Dental Spa combines world-class clinical expertise with the tranquil ambiance of a high-end retreat.
+                        </p>
+                        <p class="text-lg text-on-surface-variant leading-relaxed mb-6">
+                            We've spent a decade refining the intersection of technology and comfort, creating an environment where patients actually look forward to their dental visits.
+                        </p>
+                        <div class="flex flex-wrap gap-6">
+                            <div class="flex items-center gap-2">
+                                <span class="material-symbols-outlined text-tertiary">verified</span>
+                                <span class="font-semibold text-primary">15+ Years Excellence</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <span class="material-symbols-outlined text-tertiary">spa</span>
+                                <span class="font-semibold text-primary">Holistic Approach</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="reveal delay-200 relative">
+                        <div class="absolute -inset-4 bg-tertiary opacity-20 rounded-3xl -z-10 transform rotate-3"></div>
+                        <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=800&q=80" alt="Lumina Dental Spa Interior" class="rounded-2xl shadow-lg w-full">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Mission Statement -->
+        <section class="mission-section py-section">
+            <div class="container text-center reveal">
+                <h2 class="text-white font-display text-2xl mb-8">Our Mission</h2>
+                <blockquote class="mission-quote">
+                    "To redefine the dental experience by prioritizing human connection, technological innovation, and patient emotional well-being above all else."
+                </blockquote>
+                <div class="mission-divider"></div>
+            </div>
+        </section>
+
+        <!-- What Makes Us Different -->
+        <section class="section bg-surface-container-low">
+            <div class="container">
+                <div class="text-center mb-16 reveal">
+                    <span class="badge badge-tertiary mb-4">Our Approach</span>
+                    <h2>What Makes Us Different</h2>
+                    <p class="text-on-surface-variant max-w-2xl mx-auto mt-4">
+                        Beyond just cleanings, we focus on the sensory experience of every visit.
+                    </p>
+                </div>
+                
+                <div class="bento-grid">
+                    <!-- Bento Large -->
+                    <div class="bento-item bento-large reveal">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                            <div>
+                                <span class="material-symbols-outlined text-4xl text-primary mb-4">psychology</span>
+                                <h3 class="card-title mb-3">Anxiety-Free Environment</h3>
+                                <p class="card-text">
+                                    We utilize sensory-focused design, including aromatherapy, noise-canceling headphones, and weighted blankets to ensure you feel grounded throughout your treatment.
+                                </p>
+                            </div>
+                            <div class="rounded-xl overflow-hidden h-[250px]">
+                                <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=600&q=80" alt="Anxiety-free environment" class="w-full h-full object-cover image-hover">
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Bento Medium -->
+                    <div class="bento-item reveal delay-100">
+                        <span class="material-symbols-outlined text-4xl text-primary mb-4">biotech</span>
+                        <h3 class="card-title mb-3">Advanced Tech</h3>
+                        <p class="card-text mb-4">
+                            Digital impressions and 3D imaging mean no more messy molds and faster, more accurate results.
+                        </p>
+                        <ul class="space-y-2 pt-4 border-t">
+                            <li class="flex items-center gap-2 text-sm">
+                                <span class="w-2 h-2 bg-primary rounded-full"></span>
+                                AI Diagnostics
+                            </li>
+                            <li class="flex items-center gap-2 text-sm">
+                                <span class="w-2 h-2 bg-primary rounded-full"></span>
+                                Laser Dentistry
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Bento Small -->
+                    <div class="bento-item reveal delay-200">
+                        <span class="material-symbols-outlined text-4xl text-primary mb-4">diversity_1</span>
+                        <h3 class="card-title mb-3">Bespoke Treatment</h3>
+                        <p class="card-text">
+                            Every patient receives a customized "Comfort Menu" upon arrival, tailoring the environment to their specific preferences.
+                        </p>
+                    </div>
+                    
+                    <!-- Bento Large (reverse) -->
+                    <div class="bento-item bento-large reveal delay-300">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                            <div class="rounded-xl overflow-hidden h-[250px] order-2 md:order-1">
+                                <img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?w=600&q=80" alt="Eco-friendly clinic" class="w-full h-full object-cover image-hover">
+                            </div>
+                            <div class="order-1 md:order-2">
+                                <span class="material-symbols-outlined text-4xl text-primary mb-4">eco</span>
+                                <h3 class="card-title mb-3">Eco-Conscious Clinic</h3>
+                                <p class="card-text">
+                                    We are committed to sustainable practices, from mercury-free fillings to paperless charting and water-saving technologies.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Meet the Team -->
+        <section class="section bg-white">
+            <div class="container">
+                <div class="text-center mb-16 reveal">
+                    <span class="badge badge-tertiary mb-4">Our Experts</span>
+                    <h2>Meet Our Team</h2>
+                    <p class="text-on-surface-variant max-w-2xl mx-auto mt-4">
+                        A collective of specialists dedicated to the art and science of a beautiful smile.
+                    </p>
+                </div>
+                
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <!-- Team Member 1 -->
+                    <div class="team-card reveal">
+                        <div class="team-card-image">
+                            <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=400&q=80" alt="Dr. Elena Thorne">
+                            <div class="team-card-overlay">
+                                <div class="team-card-social">
+                                    <a href="#"><span class="material-symbols-outlined">public</span></a>
+                                    <a href="#"><span class="material-symbols-outlined">mail</span></a>
+                                </div>
+                            </div>
+                        </div>
+                        <h4 class="team-card-name">Dr. Elena Thorne</h4>
+                        <p class="team-card-role">Cosmetic Director</p>
+                        <p class="card-text mt-3">
+                            Over 12 years specializing in aesthetic reconstructions and smile design with a holistic touch.
+                        </p>
+                    </div>
+                    
+                    <!-- Team Member 2 -->
+                    <div class="team-card reveal delay-100">
+                        <div class="team-card-image">
+                            <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=400&q=80" alt="Dr. Marcus Vance">
+                            <div class="team-card-overlay">
+                                <div class="team-card-social">
+                                    <a href="#"><span class="material-symbols-outlined">public</span></a>
+                                    <a href="#"><span class="material-symbols-outlined">mail</span></a>
+                                </div>
+                            </div>
+                        </div>
+                        <h4 class="team-card-name">Dr. Marcus Vance</h4>
+                        <p class="team-card-role">Lead Implantologist</p>
+                        <p class="card-text mt-3">
+                            A specialist in restorative surgery, Dr. Vance is known for his gentle touch and precision techniques.
+                        </p>
+                    </div>
+                    
+                    <!-- Team Member 3 -->
+                    <div class="team-card reveal delay-200">
+                        <div class="team-card-image">
+                            <img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?w=400&q=80" alt="Dr. Sarah Jennings">
+                            <div class="team-card-overlay">
+                                <div class="team-card-social">
+                                    <a href="#"><span class="material-symbols-outlined">public</span></a>
+                                    <a href="#"><span class="material-symbols-outlined">mail</span></a>
+                                </div>
+                            </div>
+                        </div>
+                        <h4 class="team-card-name">Dr. Sarah Jennings</h4>
+                        <p class="team-card-role">Orthodontist</p>
+                        <p class="card-text mt-3">
+                            Expert in Invisalign and traditional braces, dedicated to creating beautiful, healthy smiles.
+                        </p>
+                    </div>
+                    
+                    <!-- Team Member 4 -->
+                    <div class="team-card reveal delay-300">
+                        <div class="team-card-image">
+                            <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=400&q=80" alt="Julian Rossi">
+                            <div class="team-card-overlay">
+                                <div class="team-card-social">
+                                    <a href="#"><span class="material-symbols-outlined">public</span></a>
+                                    <a href="#"><span class="material-symbols-outlined">mail</span></a>
+                                </div>
+                            </div>
+                        </div>
+                        <h4 class="team-card-name">Julian Rossi</h4>
+                        <p class="team-card-role">Master Ceramist</p>
+                        <p class="card-text mt-3">
+                            Crafting natural, life-like restorations in our on-site lab to ensure the perfect fit and shade.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Trust Badges -->
+        <section class="section-sm bg-surface-container border-y">
+            <div class="container">
+                <p class="text-center text-sm font-semibold uppercase tracking-widest text-on-surface-variant mb-8">Recognized Excellence & Credentials</p>
+                <div class="trust-badges">
+                    <div class="trust-badge">
+                        <span class="material-symbols-outlined">verified_user</span>
+                        <span>ADA Certified</span>
+                    </div>
+                    <div class="trust-badge">
+                        <span class="material-symbols-outlined">workspace_premium</span>
+                        <span>Top Dentist 2023</span>
+                    </div>
+                    <div class="trust-badge">
+                        <span class="material-symbols-outlined">health_and_safety</span>
+                        <span>ISO 9001 Health</span>
+                    </div>
+                    <div class="trust-badge">
+                        <span class="material-symbols-outlined">emoji_events</span>
+                        <span>AACD Member</span>
+                    </div>
+                    <div class="trust-badge">
+                        <span class="material-symbols-outlined">eco</span>
+                        <span>Green Clinic Pro</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta-section py-section relative overflow-hidden">
+            <div class="cta-bg-shape cta-bg-shape-1"></div>
+            <div class="cta-bg-shape cta-bg-shape-2"></div>
+            
+            <div class="container cta-content">
+                <h2 class="cta-title reveal">Ready to Experience the Difference?</h2>
+                <p class="cta-description reveal delay-100">
+                    Schedule your first visit and discover what makes Lumina Dental Spa truly special.
+                </p>
+                <div class="cta-actions reveal delay-200">
+                    <a href="contact.html" class="btn btn-tertiary btn-lg btn-rounded animate-pulse-glow">
+                        Book Your Consultation
+                        <span class="material-symbols-outlined">arrow_forward</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <span class="material-symbols-outlined">medical_services</span>
+                        <span>Lumina Dental Spa</span>
+                    </div>
+                    <p class="footer-description">
+                        Redefining modern dentistry with a focus on patient comfort and clinical excellence.
+                    </p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook"><span class="material-symbols-outlined">public</span></a>
+                        <a href="#" aria-label="Instagram"><span class="material-symbols-outlined">photo_camera</span></a>
+                        <a href="#" aria-label="Twitter"><span class="material-symbols-outlined">share</span></a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="footer-title">Quick Links</h4>
+                    <div class="footer-links">
+                        <a href="index.html">Home</a>
+                        <a href="about.html">About Us</a>
+                        <a href="services.html">Services</a>
+                        <a href="contact.html">Contact</a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="footer-title">Services</h4>
+                    <div class="footer-links">
+                        <a href="services.html">Cosmetic Dentistry</a>
+                        <a href="services.html">Dental Implants</a>
+                        <a href="services.html">Orthodontics</a>
+                        <a href="services.html">Emergency Care</a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="footer-title">Contact Us</h4>
+                    <div class="footer-links">
+                        <a href="tel:+15551234567" class="flex items-center gap-2">
+                            <span class="material-symbols-outlined" style="font-size: 1rem;">call</span>
+                            (555) 123-4567
+                        </a>
+                        <a href="mailto:concierge@luminadentalspa.com" class="flex items-center gap-2">
+                            <span class="material-symbols-outlined" style="font-size: 1rem;">mail</span>
+                            concierge@luminadentalspa.com
+                        </a>
+                        <p class="flex items-center gap-2">
+                            <span class="material-symbols-outlined" style="font-size: 1rem;">location_on</span>
+                            123 Serenity Lane, CA 90210
+                        </p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p class="footer-copyright">© 2024 Lumina Dental Spa. Excellence in Modern Dentistry.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Patient Portal</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="hidden fixed bottom-8 right-8 w-12 h-12 bg-primary text-white rounded-full shadow-lg flex items-center justify-center hover:bg-primary-dark transition-all z-50">
+        <span class="material-symbols-outlined">keyboard_arrow_up</span>
+    </button>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>

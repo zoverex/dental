@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Book an appointment at Lumina Dental Spa. Contact us for dental services, emergency care, or general inquiries. Experience spa-like dentistry today.">
+    <meta name="keywords" content="book dentist appointment, contact dentist, dental clinic near me, emergency dentist, dentist phone number">
+    <meta name="author" content="Lumina Dental Spa">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Book Appointment | Lumina Dental Spa">
+    <meta property="og:description" content="Schedule your visit at our boutique spa-inspired clinic. We combine clinical excellence with a calming atmosphere.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://luminadentalspa.com/contact">
+    
+    <title>Book Appointment | Lumina Dental Spa</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23003b5a'><path d='M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-1 16H6c-.55 0-1-.45-1-1V6c0-.55.45-1 1-1h12c.55 0 1 .45 1 1v12c0 .55-.45 1-1 1z'/><circle cx='12' cy='12' r='3'/></svg>">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Material Symbols -->
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary': '#003b5a',
+                        'secondary': '#526069',
+                        'tertiary': '#67fcc6',
+                        'surface': '#ffffff',
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="navbar-inner">
+            <a href="index.html" class="nav-logo">
+                <span class="material-symbols-outlined">medical_services</span>
+                <span>Lumina Dental Spa</span>
+            </a>
+            
+            <div class="nav-links">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About Us</a>
+                <a href="services.html" class="nav-link">Services</a>
+                <a href="contact.html" class="nav-link active">Contact</a>
+            </div>
+            
+            <div class="nav-cta">
+                <a href="tel:+15551234567" class="nav-phone">
+                    <span class="material-symbols-outlined">call</span>
+                    (555) 123-4567
+                </a>
+                <a href="contact.html" class="btn btn-primary btn-rounded">Book Now</a>
+            </div>
+            
+            <button class="mobile-menu-btn" aria-label="Open menu">
+                <span class="material-symbols-outlined">menu</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu-overlay" class="mobile-menu-overlay"></div>
+    <div id="mobile-menu" class="mobile-menu">
+        <div class="mobile-menu-header">
+            <span class="font-display text-xl font-semibold text-primary">Menu</span>
+            <button id="mobile-menu-close" class="mobile-menu-close" aria-label="Close menu">
+                <span class="material-symbols-outlined">close</span>
+            </button>
+        </div>
+        <div class="mobile-nav-links">
+            <a href="index.html" class="mobile-nav-link">Home</a>
+            <a href="about.html" class="mobile-nav-link">About Us</a>
+            <a href="services.html" class="mobile-nav-link">Services</a>
+            <a href="contact.html" class="mobile-nav-link active">Contact</a>
+            <a href="tel:+15551234567" class="mobile-nav-link flex items-center gap-2">
+                <span class="material-symbols-outlined">call</span>
+                (555) 123-4567
+            </a>
+            <a href="contact.html" class="btn btn-primary btn-full mt-4">Book Appointment</a>
+        </div>
+    </div>
+
+    <main>
+        <!-- Page Hero -->
+        <section class="page-hero">
+            <div class="container page-hero-content">
+                <span class="page-hero-label reveal">Your Journey Starts Here</span>
+                <h1 class="page-hero-title reveal delay-100">
+                    Experience Dentistry <span class="italic">redefined as</span> <span class="italic">Wellness.</span>
+                </h1>
+                <p class="page-hero-description reveal delay-200">
+                    Schedule your visit at our boutique spa-inspired clinic. We combine clinical excellence with a calming atmosphere to ensure your comfort at every step.
+                </p>
+            </div>
+        </section>
+
+        <!-- Contact Form & Info -->
+        <section class="section bg-white">
+            <div class="container">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+                    <!-- Appointment Form -->
+                    <div class="lg:col-span-7 reveal">
+                        <div class="card p-8">
+                            <h2 class="card-title text-2xl mb-6">Request an Appointment</h2>
+                            
+                            <form id="appointment-form" class="space-y-6">
+                                <div class="form-row form-row-2">
+                                    <div class="form-group">
+                                        <label for="name" class="form-label">Full Name</label>
+                                        <input type="text" id="name" name="name" class="form-input" placeholder="Jane Doe" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="email" class="form-label">Email Address</label>
+                                        <input type="email" id="email" name="email" class="form-input" placeholder="jane@example.com" required>
+                                    </div>
+                                </div>
+                                
+                                <div class="form-row form-row-2">
+                                    <div class="form-group">
+                                        <label for="phone" class="form-label">Phone Number</label>
+                                        <input type="tel" id="phone" name="phone" class="form-input" placeholder="+1 (555) 000-0000" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="date" class="form-label">Preferred Date</label>
+                                        <input type="date" id="date" name="date" class="form-input">
+                                    </div>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="service" class="form-label">Service Needed</label>
+                                    <select id="service" name="service" class="form-select">
+                                        <option value="">Select a service...</option>
+                                        <option value="consultation">General Consultation</option>
+                                        <option value="cosmetic">Cosmetic Dentistry</option>
+                                        <option value="implants">Dental Implants</option>
+                                        <option value="orthodontics">Orthodontics</option>
+                                        <option value="whitening">Teeth Whitening</option>
+                                        <option value="emergency">Emergency Care</option>
+                                        <option value="other">Other</option>
+                                    </select>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="message" class="form-label">Your Message (Optional)</label>
+                                    <textarea id="message" name="message" class="form-textarea" rows="4" placeholder="How can we help you today?"></textarea>
+                                </div>
+                                
+                                <button type="submit" class="btn btn-primary btn-lg">
+                                    <span>Request a Callback</span>
+                                    <span class="material-symbols-outlined">arrow_forward</span>
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                    
+                    <!-- Contact Info -->
+                    <div class="lg:col-span-5 space-y-8 reveal delay-200">
+                        <!-- Contact Cards -->
+                        <div class="card p-8">
+                            <h3 class="card-title mb-6">Contact Information</h3>
+                            
+                            <div class="space-y-6">
+                                <div class="flex items-start gap-4">
+                                    <div class="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center flex-shrink-0">
+                                        <span class="material-symbols-outlined text-primary">location_on</span>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-semibold text-primary mb-1">Our Location</h4>
+                                        <p class="text-on-surface-variant">
+                                            123 Serenity Lane, Wellness District<br>
+                                            Beverly Hills, CA 90210
+                                        </p>
+                                    </div>
+                                </div>
+                                
+                                <div class="flex items-start gap-4">
+                                    <div class="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center flex-shrink-0">
+                                        <span class="material-symbols-outlined text-primary">call</span>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-semibold text-primary mb-1">Phone & Support</h4>
+                                        <p class="text-on-surface-variant">
+                                            (555) 123-4567<br>
+                                            concierge@luminadentalspa.com
+                                        </p>
+                                    </div>
+                                </div>
+                                
+                                <div class="flex items-start gap-4">
+                                    <div class="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center flex-shrink-0">
+                                        <span class="material-symbols-outlined text-primary">schedule</span>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-semibold text-primary mb-1">Working Hours</h4>
+                                        <ul class="text-on-surface-variant space-y-1">
+                                            <li class="flex justify-between gap-8">
+                                                <span>Mon - Fri:</span>
+                                                <span class="font-semibold text-primary">8:00 AM - 6:00 PM</span>
+                                            </li>
+                                            <li class="flex justify-between gap-8">
+                                                <span>Saturday:</span>
+                                                <span class="font-semibold text-primary">9:00 AM - 2:00 PM</span>
+                                            </li>
+                                            <li class="flex justify-between gap-8">
+                                                <span>Sunday:</span>
+                                                <span class="font-semibold">Closed</span>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Map Placeholder -->
+                        <div class="map-placeholder shadow-sm">
+                            <div class="text-center">
+                                <span class="material-symbols-outlined text-primary text-5xl mb-4">map</span>
+                                <p class="text-on-surface-variant mb-2">Interactive Map</p>
+                                <a href="https://maps.google.com" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm">
+                                    Get Directions
+                                    <span class="material-symbols-outlined">open_in_new</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose Us Highlights -->
+        <section class="section bg-surface-container-low">
+            <div class="container">
+                <div class="text-center mb-12 reveal">
+                    <h2>Ready to prioritize your oral health?</h2>
+                    <p class="text-on-surface-variant max-w-2xl mx-auto mt-4">
+                        Here's what you can expect when you book with us.
+                    </p>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="card text-center p-8 reveal">
+                        <div class="w-16 h-16 bg-tertiary/20 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <span class="material-symbols-outlined text-tertiary text-3xl">check_circle</span>
+                        </div>
+                        <h3 class="card-title mb-2">Complimentary Consultation</h3>
+                        <p class="card-text">New patients receive a complimentary consultation to discuss their dental goals.</p>
+                    </div>
+                    
+                    <div class="card text-center p-8 reveal delay-100">
+                        <div class="w-16 h-16 bg-tertiary/20 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <span class="material-symbols-outlined text-tertiary text-3xl">verified_user</span>
+                        </div>
+                        <h3 class="card-title mb-2">Insurance Verification</h3>
+                        <p class="card-text">We work with most major PPO insurance providers and handle all billing.</p>
+                    </div>
+                    
+                    <div class="card text-center p-8 reveal delay-200">
+                        <div class="w-16 h-16 bg-tertiary/20 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <span class="material-symbols-outlined text-tertiary text-3xl">emergency</span>
+                        </div>
+                        <h3 class="card-title mb-2">Same-Day Emergencies</h3>
+                        <p class="card-text">We reserve daily slots for urgent dental needs. Call us for immediate assistance.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="section bg-white">
+            <div class="container">
+                <div class="text-center mb-12 reveal">
+                    <span class="badge badge-tertiary mb-4">FAQ</span>
+                    <h2>Common Inquiries</h2>
+                    <p class="text-on-surface-variant max-w-2xl mx-auto mt-4">
+                        Answers to frequently asked questions about your journey with Lumina Dental Spa.
+                    </p>
+                </div>
+                
+                <div class="max-w-3xl mx-auto">
+                    <!-- FAQ 1 -->
+                    <div class="faq-item reveal open">
+                        <button class="faq-question w-full">
+                            <span>Do you accept insurance?</span>
+                            <span class="faq-icon material-symbols-outlined">expand_more</span>
+                        </button>
+                        <div class="faq-answer">
+                            Yes, we work with most major PPO insurance providers. Our concierge team will handle all billing inquiries and maximize your benefits for every treatment.
+                        </div>
+                    </div>
+                    
+                    <!-- FAQ 2 -->
+                    <div class="faq-item reveal">
+                        <button class="faq-question w-full">
+                            <span>What should I expect for my first visit?</span>
+                            <span class="faq-icon material-symbols-outlined">expand_more</span>
+                        </button>
+                        <div class="faq-answer">
+                            Your first visit includes a comprehensive digital wellness scan, oral health consultation, and a personalized treatment plan in our calming spa environment.
+                        </div>
+                    </div>
+                    
+                    <!-- FAQ 3 -->
+                    <div class="faq-item reveal">
+                        <button class="faq-question w-full">
+                            <span>Do you offer sedation dentistry?</span>
+                            <span class="faq-icon material-symbols-outlined">expand_more</span>
+                        </button>
+                        <div class="faq-answer">
+                            We offer several comfort options, including conscious sedation and aromatherapy, to ensure a completely anxiety-free experience for our nervous patients.
+                        </div>
+                    </div>
+                    
+                    <!-- FAQ 4 -->
+                    <div class="faq-item reveal">
+                        <button class="faq-question w-full">
+                            <span>Are emergency visits available?</span>
+                            <span class="faq-icon material-symbols-outlined">expand_more</span>
+                        </button>
+                        <div class="faq-answer">
+                            Yes, we reserve daily slots for urgent dental needs. Please call our office directly for immediate assistance during business hours.
+                        </div>
+                    </div>
+                    
+                    <!-- FAQ 5 -->
+                    <div class="faq-item reveal">
+                        <button class="faq-question w-full">
+                            <span>What payment options do you accept?</span>
+                            <span class="faq-icon material-symbols-outlined">expand_more</span>
+                        </button>
+                        <div class="faq-answer">
+                            We accept all major credit cards, flexible financing through CareCredit, and offer in-house payment plans. We also provide transparent pricing before any treatment begins.
+                        </div>
+                    </div>
+                    
+                    <!-- FAQ 6 -->
+                    <div class="faq-item reveal">
+                        <button class="faq-question w-full">
+                            <span>How often should I visit for a checkup?</span>
+                            <span class="faq-icon material-symbols-outlined">expand_more</span>
+                        </button>
+                        <div class="faq-answer">
+                            We recommend visiting every six months for a routine cleaning and exam. However, patients with specific concerns may benefit from more frequent visits.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <span class="material-symbols-outlined">medical_services</span>
+                        <span>Lumina Dental Spa</span>
+                    </div>
+                    <p class="footer-description">
+                        Redefining modern dentistry with a focus on patient comfort and clinical excellence.
+                    </p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook"><span class="material-symbols-outlined">public</span></a>
+                        <a href="#" aria-label="Instagram"><span class="material-symbols-outlined">photo_camera</span></a>
+                        <a href="#" aria-label="Twitter"><span class="material-symbols-outlined">share</span></a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="footer-title">Quick Links</h4>
+                    <div class="footer-links">
+                        <a href="index.html">Home</a>
+                        <a href="about.html">About Us</a>
+                        <a href="services.html">Services</a>
+                        <a href="contact.html">Contact</a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="footer-title">Services</h4>
+                    <div class="footer-links">
+                        <a href="services.html">Cosmetic Dentistry</a>
+                        <a href="services.html">Dental Implants</a>
+                        <a href="services.html">Orthodontics</a>
+                        <a href="services.html">Emergency Care</a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="footer-title">Contact Us</h4>
+                    <div class="footer-links">
+                        <a href="tel:+15551234567" class="flex items-center gap-2">
+                            <span class="material-symbols-outlined" style="font-size: 1rem;">call</span>
+                            (555) 123-4567
+                        </a>
+                        <a href="mailto:concierge@luminadentalspa.com" class="flex items-center gap-2">
+                            <span class="material-symbols-outlined" style="font-size: 1rem;">mail</span>
+                            concierge@luminadentalspa.com
+                        </a>
+                        <p class="flex items-center gap-2">
+                            <span class="material-symbols-outlined" style="font-size: 1rem;">location_on</span>
+                            123 Serenity Lane, CA 90210
+                        </p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p class="footer-copyright">© 2024 Lumina Dental Spa. Excellence in Modern Dentistry.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Patient Portal</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="hidden fixed bottom-8 right-8 w-12 h-12 bg-primary text-white rounded-full shadow-lg flex items-center justify-center hover:bg-primary-dark transition-all z-50">
+        <span class="material-symbols-outlined">keyboard_arrow_up</span>
+    </button>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>
