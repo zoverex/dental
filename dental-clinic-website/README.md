@@ -14,16 +14,20 @@ A modern, responsive dental clinic website built with HTML, Tailwind CSS, JavaSc
 
 ```
 dental-clinic-website/
-├── index.html          # Homepage
-├── about.html          # About Us & Team
-├── services.html       # All Services
-├── contact.html        # Book Appointment & FAQ
-├── css/
-│   └── styles.css     # Custom styles
-├── js/
-│   └── main.js        # JavaScript functionality
-└── assets/
-    └── images/        # Images folder
+├── public/             # Deployed static site (Cloudflare assets root)
+│   ├── index.html      # Homepage
+│   ├── about.html      # About Us & Team
+│   ├── services.html   # All Services
+│   ├── contact.html    # Book Appointment & FAQ
+│   ├── css/
+│   │   └── styles.css  # Custom styles
+│   ├── js/
+│   │   └── main.js     # JavaScript functionality
+│   └── assets/
+│       └── images/     # Images folder
+├── wrangler.jsonc      # Cloudflare Workers static assets config
+├── package.json        # Wrangler tooling + deploy scripts
+└── .gitignore
 ```
 
 ## 🚀 Tech Stack
@@ -36,15 +40,31 @@ dental-clinic-website/
 
 ## 📦 Deployment
 
-This website is deployed on **Cloudflare Pages**.
+This website is deployed on **Cloudflare**. The repo contains a [`wrangler.jsonc`](./wrangler.jsonc) config that serves `public/` as Cloudflare Workers static assets.
 
-### Deploy Instructions
+### Option A — Cloudflare Workers (via wrangler config in this repo)
+
+```bash
+npm install
+npm run deploy        # runs `wrangler deploy`
+```
+
+> Requires Cloudflare auth: run `npx wrangler login` once, or set `CLOUDFLARE_API_TOKEN`.
+
+Local preview:
+
+```bash
+npm run dev           # runs `wrangler dev`
+```
+
+### Option B — Cloudflare Pages (Git integration)
 
 1. Push to GitHub
-2. Connect repository to Cloudflare Pages
-3. Set build command: (leave empty for static site)
-4. Set output directory: `/`
-5. Deploy!
+2. In Cloudflare Dashboard → **Workers & Pages** → **Create** → **Pages** → **Connect to Git**
+3. Select this repository
+4. Build command: (leave empty — static site)
+5. Build output directory: `/public`
+6. Deploy!
 
 ## 🎨 Pages Overview
 
@@ -89,7 +109,7 @@ This website is deployed on **Cloudflare Pages**.
 ## 🔧 Customization
 
 ### Colors
-Edit CSS variables in `css/styles.css`:
+Edit CSS variables in `public/css/styles.css`:
 ```css
 :root {
     --color-primary: #003b5a;
@@ -100,10 +120,10 @@ Edit CSS variables in `css/styles.css`:
 
 ### Content
 Simply edit the HTML files to update content:
-- `index.html` - Homepage
-- `about.html` - About page
-- `services.html` - Services page
-- `contact.html` - Contact page
+- `public/index.html` - Homepage
+- `public/about.html` - About page
+- `public/services.html` - Services page
+- `public/contact.html` - Contact page
 
 ## 📱 Browser Support
 

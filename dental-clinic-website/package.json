@@ -1,0 +1,14 @@
+{
+  "name": "zoverex-dental-temp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Lumina Dental Spa static website deployed on Cloudflare",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "build": "echo \"Static site - no build step required\""
+  },
+  "devDependencies": {
+    "wrangler": "^4.123.0"
+  }
+}
